@@ -1,70 +1,62 @@
-2026-11-28
-每日早报 · 11月28日（周六）
+2026-11-29
+每日早报 · 11月29日（周日）
 
-【一、AI 工具快报】
+一、AI 工具快报
 
-1. Codewhale：开源 Rust 终端编程 Agent，GitHub 41.2K 星，支持 50+ 模型商和 Ollama 等本地模型，默认 DeepSeek V4.1 Flash，带 /undo 和 PR 审查（codewhale review --pr N）。用便宜模型就能跑类似 Claude Code 的流程。
-https://github.com/codewhale-hq/Codewhale
+1. Gemini 4 Argon 向全球开发者开放：Gemini API 可用，推出价 $2/百万输入、$10/百万输出，Vals Index 第一，编码、法律、金融强。做开发可直接换模型测试。
+https://gmt8press.com/flash/detail/1554861
 
-2. Clay 测算：用 AI 给 4000 万家公司做客户画像匹配打分只需约 1500 美元，1 万家名单约 0.38 美元。获客里「筛选」已近乎免费，价值在后续触达；合理预算约 1-10 美元/有效线索。
-https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/
+2. Kimi K3.1 Pro 发布：3T 参数、1M 上下文，编码和长程 Agent 提升明显，另有约 23 倍输出速度的 Highspeed 版，kimi.com / Kimi Code / API 可用。
+https://gmteight.com/flash/detail/1572324
 
-3. Clay 建议：自训模型要等年 AI 开销达 1000 万-1 亿美元才划算，小团队先用开源模型+好提示词。
-https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/
+3. 美团开源 LongCat-2.5（MIT 协议）：1.6T 总参数、1M 上下文，主打整项目构建，可商用部署，适合自建编程 Agent。
+https://gmteight.com/flash/detail/1600748
 
-4. GPT-6.2 Astra：有作者称能在 30-60 分钟内证明百万变量优化题的最优性，属个人博客单方说法，暂无独立验证，先当信号。
-https://x.com/DmitryRybin1/status/2125618051160932430
+4. 百度开源 ERNIE 5.5 Flash Base：MoE，280B 总参数/14B 激活，推理上下文最高 1M，可免费下载微调。
+https://gmteight.com/flash/detail/1594611
 
-5. Nothing Ear (note)：带录音转写的 AI 耳机，12 月 8 日正式发布，价格和订阅未知。
-https://www.therundown.ai/news/nothing-ear-note-ai-recording-earbuds
+5. Mistral Large 4 公开预览：约 1.05 万亿参数、开放权重，主打编程与企业场景，可做开源对比选型。
+https://www.dcns.ru/news/4769
 
-6. Google Cogentic：未公告地在 GitHub 放出 6 篇由 Gemini 4 系列模型 Agent 生成的研究论文。
-https://x.com/AndrewCurran_/status/2125596087520223658
+6. JetBrains 发布 Mellum2.1 Instruct：Apache 协议开源编码小模型，不输出思维链，token 更省，适合本地跑编程 Agent。
+https://ravilution.ai/gazette/topics/model-releases
 
-（今日未发现公开邀请码或新的降价信息。）
+二、支付行业动态
 
-【二、支付行业动态】
-
-1. 央行贵州分行11月27日公示：嘉联支付贵州分公司因违反清算管理、数据安全规定，被没收违法所得56.7万元、罚款192.5万元；贵阳银行因违反收单业务管理等被罚228.3万元。
+1. 11月27日监管集中公示罚单：嘉联支付贵州分公司因违反清算、数据安全管理规定，罚没约249.2万元；贵阳银行因违反收单业务管理等被罚228.3万元。
 https://finance.sina.com.cn/jryx/fd/2026-11-27/doc-inkaewua5387758.shtml
-https://finance.sina.com.cn/jryx/fd/2026-11-27/doc-inkaewtw7734519.shtml
+https://www.chnfund.com/article/AR750c1667-1ddb-d44d-c77c-3a253491610d
 
-2. 付临门更名「上海富临门支付」，重整计划执行完毕，注册资本增至2亿元，原合同继续履行。
-https://www.163.com/dy/article/LCOFSBUN05568W0A.html
+2. 传人行下发通知，进一步整治无证经营支付业务，以持证机构为重点检查对象，查其为无证机构提供支付清算服务（媒体转述，待官方确认）。
+https://www.yesdaily.com/xinwen_18607.html
 
-3. 年内已有十家持牌支付机构退出，央行累计注销支付牌照118张；行付通获批吸收合并东方付通，12月25日起分批切换备付金账户。
-https://www.cnsonews.com.cn/bank/20261126/adadc16de1753d72149e8b889c176e68.html
+3. 行付通获准吸收合并东方付通，备付金账户自12月25日起分批切换，最晚2027年3月24日前完成。
 https://www.mpaypass.com.cn/news/202611/26181726.html
 
-4. 商务部等8部门印发《服务贸易发展“十五五”规划》，提出完善入境支付便利化、拓宽 CIPS 网络；东盟与中日韩成立跨境数字支付工作组。
+4. 商务部等8部门印发服务贸易“十五五”规划，提出完善入境支付便利化、拓宽 CIPS 网络。
 https://www.mpaypass.com.cn/news/202611/26181726.html
 
-【三、支付招标（含中标动态）】
+三、支付招标（按截止日由近到远）
 
-1. 北京农商银行 2027-2029年物美POS收单运维服务（单一来源，拟定杉德银卡通）｜公示截止11月30日｜预算见公告
-https://www.bjrcb.com/jzcgxxgg/info/CPMS_MH20261124_1/html/fc3d91c663834d3cb4ac316129502983.html
+1. 厦门安胜代购代支付服务项目（询比，第1次变更）｜招标方：见公告｜预算：98.52万元｜截止：11月30日19:00（已延期）
+https://fj.qianlima.com/zbcontent-652137582.html
 
-2. 中免集团（北京）首都机场上门收款及收单结算服务（重新招标）｜招标人：中免集团（北京）免税品｜文件获取11月27日-12月2日，开标日见公告｜合同至2033年2月
+2. 首都机场上门收款及收单结算服务采购（重新招标）｜中免集团（北京）免税品｜预算：见公告｜文件获取至12月2日，开标见公告
 https://dzzb.ctg.cn/cms/cmszhaozhaobiaoysgg/c4c0c8d4e3184e419cb93bc1dccc04cc.html
 
-3. 交通银行深圳分行2027年收单业务线下维护服务（POS/二维码装撤机、巡检等，选1家，服务期1年）｜11月27日发布｜截止日见公告
-https://gd.zhiliaobiaoxun.com/article/121185541
-
-4. 华夏银行成都分行收单业务聚合支付技术外包（竞争性磋商）｜11月26日发布｜预算、截止日见公告
-https://www.ahzb.net/info/china/134130269.html
-
-5. 华夏银行兰州分行收单外包集中采购、成都分行POS巡检外包（供应商征集）｜11月27日发布｜详情见公告
-https://biaoxun.shuidi.cn/company-detail/0e1357a3a34513ce3556f8de969dd601.html
-
-6. 农行西藏分行商户收单业务外包服务（公开招标）｜11月26日发布｜详情见公告（同上页）
-https://biaoxun.shuidi.cn/company-detail/0e1357a3a34513ce3556f8de969dd601.html
-
-7. 深圳电信聚合支付平台的综合支付平台二次开发（询比）｜预估45.67万元（不含税）｜11月26日发布｜截止见公告
+3. 深圳电信聚合支付平台的综合支付平台二次开发服务（询比）｜深圳电信｜预估45.67万元（不含税）｜截止：见公告（11月26日发布）
 https://www.yfbzb.com/inviteBid/detail/20261126_651591531.html
 
+4. 华夏银行成都分行收单业务聚合支付技术外包（竞争性磋商）｜华夏银行成都分行｜预算：见公告｜截止：见公告（11月26日发布）
+https://www.ahzb.net/info/china/134130269.html
+
+5. 华夏银行兰州分行收单外包集中采购、成都分行POS收单巡检外包、农行西藏分行商户收单外包（均11月26-27日发布）｜预算/截止：见公告
+https://biaoxun.shuidi.cn/company-detail/0e1357a3a34513ce3556f8de969dd601.html
+
 中标动态：
-- 邮储银行河南省分行2026年收单业务外包：第一候选人福建银众，另有北京盛华伟兴、杉昊、旺壹、博北，公示11月28-30日。https://www.mpaypass.com.cn/news/202611/27202828.html
-- 兴业银行福州分行2027-2028零售合作收单：通联、银联商务、星驿、拉卡拉、收钱吧、银盛、嘉联入围，公示至11月30日。https://www.mpaypass.com.cn/news/202611/26174331.html
-- 南通农商银行2027年收单业务外包：上海力竹中标，946800元。https://www.mpaypass.com.cn/news/202611/26174058.html
+- 兴业银行福州分行2027-2028零售合作收单：通联第一，银联商务、星驿、拉卡拉、收钱吧、银盛、嘉联入围；公示至11月30日。https://www.mpaypass.com.cn/news/202611/26174331.html
+- 邮储银行河南分行2026收单业务外包：福建银众第一候选；公示11月28-30日。https://www.mpaypass.com.cn/news/202611/27202828.html
+- 邮政贵州分公司2027-2028商户结算合作（包1）：福建星驿第一，银联商务贵州、拉卡拉、银盛、易生依次；公示至11月30日。https://cpcm.chinapost.com.cn/cn/report/2611/7964-1.htm
+- 南通农商银行2027收单业务外包：上海力竹，中标价94.68万元。https://www.mpaypass.com.cn/news/202611/26174058.html
 
 免费订阅：hot.yqspay.com
