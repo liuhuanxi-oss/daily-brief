@@ -1,76 +1,67 @@
-2026-12-01
-每日早报 · 12月1日（周二）
+2026-12-02
+每日早报 · 12月2日
 
-一、AI 工具快报
+【一、AI 工具快报】
 
-1. Cursor 桌面端更名 Grok Build：SpaceX 旗下把 Cursor 与自家编程工具统一到 Grok Build 品牌，智能体窗口重写、可并行多智能体，终端版可调用 Anthropic、Google 等第三方模型；12月7日起在 Slack/GitHub/Linear/Jira 里召唤改为 @Build。你的现有会话和模型照常可用。
-https://www.ai-club.cn/news-article/70977
+1. 亚马逊发布开源权重编码/Agent 模型 Ergo：官方称 Bedrock 上输出超 400 token/秒，已在 Kiro 开放实验预览。可本地部署或微调，做低成本编码 Agent 值得试。
+https://www.aboutamazon.com/amazon-ergo
 
-2. Gemini API 今天起涨价：Gemini 4 Carbon、Argon 输入/输出从 $2/$10 涨到 $4/$20（每百万 token），Neon（$3/$15）、Hydrogen（$1.5/$7.5）不变。用 Carbon/Argon 跑批量任务的要重算成本，可改用 Neon 或 Hydrogen。
-https://www.techtimes.com/articles/331799/20261130/google-gemini-api-price-increase-tuesday-puts-gemini-4-argon-carbons-4-20-neon-costs-25-less.htm
+2. Codex Cloud 现可调用浏览器和桌面：能自己跑页面、复现 bug，通过私有预览链接试用应用或 SSH 连入。
+https://e-acc.ai/daily/2026-12-01
 
-3. OpenAI 发布 GPT-6.1 Terra：中档模型，已在 ChatGPT Work、Codex 和 API 上线，$1/$5 每百万 token，官方称比上代便宜 50%。日常写代码、批量生成文案可以优先试它省钱。
-https://featureddaily.com/news/openai-launches-gpt-6-1-terra-a-faster-cheaper-medium-sized-model
+3. Cursor 桌面端并入「Grok Build」名下，称经 Agent 重写后快 3 到 10 倍（官方数据，暂无独立测评）。
+https://aiskills.team/en/blog/ai-digest-2026-12-01
 
-4. Claude 更新：Claude Code 2.1.333 的 /code-review 支持读取仓库根目录 REVIEW.md；Claude projects 新版在 Team/Enterprise 开启 beta，可拆线程并行、云端续跑。
-https://aibreakingwire.com/claude-code
-https://support.claude.com/en/articles/12138966-release-notes
+4. Claude Security 以 GitHub Action 形式上线：自动审查 PR，可拦截合并。给客户交付 AI 写的代码时可当安全兜底。
+https://aiskills.team/en/blog/ai-digest-2026-12-01
 
-5. 免费额度在收紧：OpenCode 上 Hy4 Flash 免费期结束，转付费 $0.07/$0.281；Google Antigravity 11月30日起免费用户只剩 Gemini 4 Hydrogen 一个模型。依赖免费模型的脚本建议检查一下。
-https://blog.gravitywell.xyz/opencode-go-drops-kimi-k2-7-code-hy4-flash-and-hungerg-free-windows-end/
-https://efreedirectory.com/google-antigravity-cuts-free-users-to-one-gemini-model-today-and-two-paid-models-leave-too/
+5. 阶跃星辰 Step 5 转正式 API：100 万 token 上下文，输入 $1、输出 $2.7 每百万 token，面向编码和 Agent。
+https://www.usethissi.com/new
 
-6. 千问发布全双工实时语音模型 Qwen-Audio-3.1-Live：可边听边说、被打断能改口，支持工具调用，最多4路任务并行。做智能外呼、语音客服获客的可以关注。
-https://www.aijourney.vip/7324.html
+6. Gemini API 变动：Gemini 4 Carbon/Argon 的引入价 11 月 30 日结束，现为输入 $4、输出 $20 每百万 token；gemini-2.5-pro 12 月 1 日起自动路由到 gemini-3.8-flash，成本和行为可能变，建议检查调用。
+https://aistudio.google.com/docs/changelog
 
-二、支付行业
+【二、支付行业动态】
 
-【行业动态】
-
-1. 摩宝支付牌照注销：央行注销名单新增成都摩宝网络科技，备注“不予续展，到期退出”，是今年第11张被注销牌照，也是长期牌照换证以来首家被明确不予续展的机构。
-https://finance.sina.com.cn/roll/2026-11-30/doc-inkanwzm3262645.shtml
-
-2. 收单罚单密集：广发银行贵阳分行因收单业务等7项违法被罚187.5万元；嘉联支付贵州分公司因清算、数据安全管理违规罚没约249.2万元；东山农信联社被罚71.25万元（含收单业务违规）。
+1. 收单罚单：人行贵州省分行披露，广发银行贵阳分行因违反收单、数据安全、反洗钱等 7 项被罚 187.5万；嘉联支付贵州分公司因清算、数据安全违规罚没约 249.2万。
 https://www.mpaypass.com.cn/news/202611/30112923.html
 https://news.10jqka.com.cn/20261130/c682345661.shtml
-https://www.mpaypass.com.cn/news/202611/30191932.html
 
-3. 《跨境赌博防治条例》发布：国务院发布，2027年1月1日起施行，要求金融机构和非银行支付机构落实监测、报告义务，违者依法处罚。做跨境收款的要留意合规。
-https://m.mpaypass.com.cn/news/202611/30181242.html
+2. 摩宝支付牌照被注销：2026年8月28日人行不予续展，是长期牌照换证启动以来首家被不予续展的机构；今年已注销 11 张，累计 119 张。
+https://www.mpaypass.com.cn/news/202611/30154405.html
 
-4. 据媒体报道，人民银行下发《关于进一步加强无证经营支付业务整治工作的通知》，以持证机构为重点检查对象，查为无证机构提供支付清算服务的行为（消息来自媒体转述，原文未公开）。
+3. 国务院《跨境赌博防治条例》2027年1月1日起施行，要求金融机构、非银行支付机构落实监测和报告义务，违者依法处罚。
+https://www.mpaypass.com.cn/news/202611/30181242.html
+
+4. 据媒体报道（来自行业消息人士，未见官方原文），人行下发通知，要求持证机构自查并整治为无证机构提供支付清算服务的行为，下月底前完成自查自纠。聚合支付、服务商合作需留意。
 https://www.yesdaily.com/xinwen_18607.html
 
-【支付招标】（按截止日由近到远）
+【三、支付招标（按截止日由近到远）】
 
-1. 招商银行信用卡中心支付宝分期场景技术服务采购项目供应商征集
-招标方：招商银行信用卡中心；预算：见公告；报名截止：12月1日 23:59（今天）；要求有支付宝渠道向国有及股份行提供分期场景技术服务的授权说明函
-https://www.mpaypass.com.cn/news/202611/25085038.html
-
-2. 广发银行信用卡中心微信和支付宝服务商集采项目（公开招标）
-招标方：广发银行信用卡中心；预算：见公告（保证金10万元，拟选3-5家，合同期2年）；报名截止：12月2日 17:30；投标截止/开标：12月8日 09:30
+1. 广发银行信用卡中心微信和支付宝服务商集采项目
+招标方：广发银行信用卡中心；选 3-5 家，服务期 2 年；保证金 10 万
+报名/购文件截止：12月2日 17:30（今天）；投标截止：12月8日 09:30
 https://www.mpaypass.com.cn/news/202611/25175037.html
 
-3. 中国银联厦门分公司重点行业商户激励项目合作机构招募
-招标方：中国银联厦门分公司；预算：见公告；报名截止：12月15日；招募航空、保险等重点行业商户拓展的收单机构
-https://www.qianlima.com/bid-652072085.html
+2. 兴业银行南宁分行信用卡中心自收单业务专业化服务外包项目
+招标方：兴业银行南宁分行信用卡中心；预算 93.6万
+投标截止：12月22日 15:00（需有收单外包备案）
+https://www.mpaypass.com.cn/news/202612/01183248.html
 
-4. 首都机场上门收款及收单结算服务采购项目（重新招标）
-招标方：中国旅游集团中免股份有限公司；预算：见公告；截止/开标：见公告（11月27日发布）
-https://dzzb.ctg.cn/cms/cmszhaozhaobiaoysgg/c4c0c8d4e3184e419cb93bc1dccc04cc.html
+3. 农行山西省分行 2026-2029 年商户收单业务外包采购项目
+招标方：中国农业银行山西省分行；入围不超 3 家；最高限价见公告
+文件领取至 12月8日；开标/投标截止：12月23日 09:00
+https://www.mpaypass.com.cn/news/202612/01200415.html
 
-【中标动态】
+4. 昆山农商银行新大陆 POS 机软件开发「支付即开票」功能采购项目
+招标方：江苏昆山农村商业银行；预算见公告
+投标截止：12月23日 17:00
+https://www.ksrcb.cn/krcb/2026-12/01/article_2026120116341715837.html
 
-5. 中国融通集团财务公司统一支付平台项目第3期：第1中标候选人银联商务，报价155.18万元；公示期至12月3日。
-https://www.dlnyzb.com/detail/43606051
-
-6. 青岛农商银行扫码收单系统架构优化及信创升级建设项目：北京开科唯识中标，108万元；公示期12月1日至12月3日。
-https://www.mpaypass.com.cn/news/202611/30130210.html
-
-7. 金华银行统一收单系统国产化改造项目：上海睿民互联网科技单一来源成交，含税58万元。
+中标/成交动态：
+- 广西北部湾银行「AI+支付场景」联合收单入围项目：拟入围通联支付、富友支付，公示至 12月4日。
+https://www.mpaypass.com.cn/news/202612/01201139.html
+- 金华银行统一收单系统国产化改造：上海睿民成交，58万（单一来源）。
 https://www.mpaypass.com.cn/news/202611/30185543.html
-
-8. 农业银行宁夏分行商户收单外包服务项目：深圳银雁科技中标，商户维护费15.80元/户/月（含税）；分期交易结算服务费100元/万元（含税）。
-https://nx.zhiliaobiaoxun.com/article/121255217
 
 免费订阅：hot.yqspay.com
