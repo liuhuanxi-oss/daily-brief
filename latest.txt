@@ -1,78 +1,68 @@
-2026-12-05
-每日早报 · 12月5日（周六）
+2026-12-06
+每日早报 · 12月6日（周日）
 
 【一、AI 工具快报】
 
-1. MiniMax M4 发布：2.74 万亿参数、100 万上下文，已上线 MiniMax Code 和 API，价格每百万 token 输入 0.8 美元/输出 3.1 美元，开源权重稍后放出。做长任务编程、批量内容生成可以拿来对比成本。
-https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/
+1. 阿里开源 Qwen4-35B-A3B（Apache 2.0）：350亿参数、每token激活30亿、100万上下文，Artificial Analysis 测得每任务约$0.55，约 18GB 内存可本地跑，Ollama 已上架。对你：客户数据不能上云的场景，可做本地助手/文档处理。
+https://aiskills.team/en/blog/ai-digest-2026-12-05
 
-2. Qwen4-35B-A3B 开源（Apache-2.0）：多模态 MoE，激活约 3B、100 万上下文，llama.cpp / vLLM / MLX 首日支持，本地部署做获客内容、客服机器人成本很低。
-https://huggingface.co/blog/qwen4
+2. GitHub Copilot Fusion（多模型）登顶 AA 编程智能体指数：每任务$4.13，对比 Claude Code+Opus 5.5 的$12.61，约三分之一成本。对你：写代码的成本可对比试跑一次。
+https://aiskills.team/en/blog/ai-digest-2026-12-05
 
-3. Claude Code 2.1.337：支持 /plugin install 直接从 git 地址装插件，Skills 可转后台运行，修了一批 bug。
-https://ai-tldr.dev/
+3. 智能体“外壳”比模型更影响成本：同模型下 Claude Code 比 Pi 贵 2.1 倍、成功率无差别；Codex 开子智能体成本翻 3 倍无收益。对你：报价前用两种工具跑一遍真实任务。
+https://aiskills.team/en/blog/ai-digest-2026-12-05
 
-4. 免费额度：OpenRouter 上 Flint 1.1（recursive/flint-v1.1:free）免费，号称为编码智能体优化，无充值账号约 50 次/天；Vercel AI Gateway 也免费提供，可接 Claude Code / Codex。
-https://agentsbench.dev/deals/openrouter-flint-11-free
+4. Pipedream 被入侵：Perplexity 已停用数百个连接器，建议轮换静态 API Key。对你：用到自动化/连接器的，今天检查并更换密钥。
+https://aiskills.team/en/blog/ai-digest-2026-12-05
 
-5. GLM-5.4 上线 Ollama 云端，价格同 GLM-5.3；OpenCode Go 也加入 GLM-5.4 和 MiniMax M4（月额度 15 美元）。可在 Claude Code 里换便宜模型。注意：有测评称其智能体任务 token 用量偏高，按任务算成本。
-https://fluxaivory.com/ai-radar-20261204/
-https://whichaicoder.com/shipped/
+5. Anthropic 发布 Terraform Provider 公测：用代码管理 Managed Agents、工作区、保险库、Skills。对你：团队做智能体配置可走代码评审。
+https://aiskills.team/en/blog/ai-digest-2026-12-05
 
-6. Google Gemini 4 Live / Live Translate：首句语音 0.39 秒，翻译 70+ 语言，第三方测算约 4.15 美元/小时输入音频。做语音外呼、多语言客服获客有参考价值。
-https://aiskills.team/en/blog/ai-digest-2026-12-04
+6. OpenRouter 上 Amazon Ergo 1.0（开放权重，$1/$3 每百万token）首3日表现居今年美国开放权重模型之首；GLM-5.4 指数从32升到42，价格$1.40/$4.40。对你：低价备选模型。
+https://aiskills.team/en/blog/ai-digest-2026-12-05
 
 【二、支付行业动态】
 
-1. 据 21 世纪经济报道，15 家支付机构（含拉卡拉等头部）被暂停新增银行卡收单商户入网，期限 15 至 30 天，需整改；存量商户和条码支付不受影响。属知情人士消息，暂无官方公告。
-https://www.21jingji.com/article/20261204/herald/261ea78b98a9eebf0c630eac018c0c84.html
+1. 15家支付机构被暂停新增银行卡收单商户入网（含拉卡拉、星驿付、嘉联等），期限15-30天并需整改；存量商户和条码支付不受影响。
+https://www.21jingji.com/article/20261204/herald/9a943506c30f94a00d75b850c02ad5b9.html
 
-2. 摩宝支付牌照不予续展、被注销，为年内第 11 张；此前 7 月被罚没 2942.92 万元。12月4日央行名单又更新，陕西易通商联注销，累计已注销 120 张。
-https://www.chinanews.com.cn/cj/2026/12-04/10742657.shtml
-https://www.mpaypass.com.cn/news/202612/04193638.html
+2. 央行注销陕西易通商联支付牌照（注销日11月30日），年内第12张、累计120张，持牌机构剩151家。
+https://finance.eastmoney.com/a/202612053948384295.html
 
-3. 两协会约谈 30 余家平台和支付机构，点名默认开通贷款、贷款设为首选付款方式、免密支付知情权不足等「无感借贷」问题，将发布负面案例并移送监管。
-https://finance.caixin.com/m/2026-12-04/102511515.html
+3. 成都摩宝被央行不予续展，牌照到期退出；此前7月被罚没2942.92万元。
+https://finance.eastmoney.com/a/202612033946843439.html
 
-4. 人民银行山东省分行联合市场监管局发布公告，未持牌主体名称含「支付」「清算」「结算」字样的，需变更或注销。
-https://www.dzwww.com/news/sdnews/202612/t20261204_18361275.htm
+4. 互金协会、支付清算协会约谈30余家平台和支付机构：整治默认开通贷款、贷款设为首选付款方式、免密支付知情权等问题。
+http://www.zqrb.cn/jrjg/zh/2026-12-04/A1796289505616.html
 
-【三、支付招标（按截止日由近到远）】
+【三、支付招标】（按截止日由近到远）
 
-1. 新网银行 新二代支付系统建设项目 / 新网上支付跨行清算系统建设项目（两项）
-招标方：四川新网银行 预算：见公告 报名截止：12月8日 18:00
-https://www.mpaypass.com.cn/news/202612/04153441.html
+1. 新网银行新网上支付跨行清算系统建设项目 | 四川新网银行 | 预算见公告 | 报名截止12月8日18:00（需有总行级案例）
 https://www.mpaypass.com.cn/news/202612/04153535.html
+（同日另有「新二代支付系统建设项目」：https://www.mpaypass.com.cn/news/202612/04153441.html ）
 
-2. 平阴农商银行 联合收单业务入围采购（谈判采购，入围2家）
-招标方：山东平阴农商银行 预算：见公告 谈判文件获取截止：12月9日 17:00
+2. 平阴农商银行联合收单业务入围项目（谈判采购，入围2家）| 山东平阴农商银行 | 预算见公告 | 获取文件截止12月9日，开标日见公告
 https://www.mpaypass.com.cn/news/202612/03170105.html
 
-3. 中信银行郑州分行 对公收单业务外包服务采购（选2家，服务期2027-2028年）
-招标方：中信银行郑州分行 预算：见公告 开标：12月21日 14:30
-https://www.mpaypass.com.cn/news/202612/04195652.html
+3. 中国邮政2026-2028年存折打印机项目 | 中国邮政集团 | 限价1035元/台，3年预估47022台 | 获取文件截止12月10日，开标日见公告
+https://www.chinapost.com.cn/cn/report/2612/1159-1.html
 
-4. 华夏银行西安分行 收单业务聚合支付技术服务外包（选3家）
-招标方：华夏银行西安分行 预算：见公告 开标：12月23日 14:30
-https://www.mpaypass.com.cn/news/202612/03093913.html
+4. 中信银行郑州分行对公收单业务外包服务（POS+码牌）| 中信银行郑州分行 | 预算见公告 | 开标12月21日14:30
+https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261204/1313573138243518464.html
 
-5. 兴业银行龙岩分行 2026-2028年度合作收单采购
-招标方：兴业银行龙岩分行 预算：120万元 开标：12月24日 09:00
+5. 兴业银行龙岩分行2026-2028年度合作收单 | 兴业银行龙岩分行 | 预算120万元 | 开标12月24日09:00
 https://www.mpaypass.com.cn/news/202612/03130041.html
 
-6. 兴业银行福州分行 2027-2028年度企金合作收单采购
-招标方：兴业银行福州分行 预估规模：180万元（手续费补贴费率限价0.28%） 开标：12月25日 09:00
+6. 兴业银行福州分行2027-2028年度企金合作收单 | 兴业银行福州分行 | 预估180万元，费率补贴上限0.28% | 开标12月25日09:00
 https://www.mpaypass.com.cn/news/202612/04195839.html
 
-7. 达州银行 联合收单业务采购（中标1家）
-招标方：达州银行 预算：见公告 开标：12月28日 10:30
+7. 达州银行联合收单业务采购 | 达州银行 | 预算见公告 | 开标12月28日10:30
 https://www.mpaypass.com.cn/news/202612/04195210.html
 
-8. 广州银行 人民币跨境支付系统建设采购（需有总行级人民币跨境直参系统业绩，含POC测试）
-招标方：广州银行 预算：见公告 开标：2027年1月4日 09:30
+8. 广州银行人民币跨境支付系统建设 | 广州银行 | 预算见公告 | 开标2027年1月4日09:30（含POC测试）
 https://www.mpaypass.com.cn/news/202612/04200039.html
 
-中标动态：兴业银行泉州分行企金合作收单营销项目，拉卡拉、银联商务福建分公司、星驿支付中标，费率均为 0.28%/户。
-https://www.mpaypass.com.cn/news/202612/04194949.html
+中标动态：华夏银行武汉分行场景化收单拓客引流项目成交候选人公示（第一名：武汉利楚商务服务）
+https://m.mpaypass.com.cn/news/202612/03123318.html
 
 免费订阅：hot.yqspay.com
