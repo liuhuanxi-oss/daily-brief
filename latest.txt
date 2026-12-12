@@ -1,86 +1,58 @@
-2026-12-11
-每日早报 · 12月11日（周五）
+2026-12-12
+每日早报 · 12月12日（周六）
 
 【一、AI 工具快报】
 
-1. Claude Duet 正式开放（12/10）：Anthropic 的主动式工作 agent 取消排队，Pro/Max/Ultra/Team 订阅者在150+国家可用（欧盟/英国/瑞士暂不开放），默认 Opus 5.5，自带云端浏览器，每天早上推送工作简报；与 Claude、Claude Code 共用额度。适合拿来做获客线索跟进、日报自动化。
-https://claude.com/resources/articles/claude-duet-waitlist-lifted
+1. OpenAI 发布 GPT-6.3 Astra：已在 ChatGPT（Plus 及以上）、Codex 和 API（gpt-6.3-astra）上线，价格不变（输入 $8 / 输出 $40 每百万 token），号称 Terminal-Bench 成本仅为竞品十分之一。对你：写代码的 Codex 可直接换新模型。
+https://openai.com/index/introducing-gpt-6-3-astra
 
-2. OpenAI GPT-6.1 Terra：中型模型，API 价格每百万 token 输入$1/输出$5，比上一代 Terra 便宜50%，已上线 Codex 和 ChatGPT Work（模型名 gpt-6.1-terra）。写代码、批量处理成本低。
-https://featureddaily.com/news/openai-launches-gpt-6-1-terra-a-faster-cheaper-medium-sized-model
+2. Claude Duet 取消等候名单：Pro、Max、Ultra、Team 订阅用户可在 iOS、Android、Mac、网页使用（欧盟/英国/瑞士暂不支持）。对你：有订阅的话直接试，不用再排队。
+https://icreat.ai/ai-news/daily/2026-12-11
 
-3. Google AI Ultra 订阅可用于第三方编码 agent：Amp、OpenCode、OpenClaw 等7个工具里可直接跑 Gemini 4（Neon/Carbon/Hydrogen），试点到2027-01-09，仅限个人 @gmail.com 的 Ultra 用户。Gemini 4 Neon 另有1M上下文，API $3/$15（每百万 token）。
-https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
-https://aibriefs.news/briefing/2026-12-10
+3. Google 发布 Gemini Transcribe 1 / Live 1 语音转写：88 种语言，批量版支持 8 小时音频、8 人区分，已进 Gemini API 和 AI Studio，价格更低。对你：做语音客服、通话/视频内容转写更便宜。
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
 
-4. GitHub Copilot Fusion：自动为每一步选模型/推理强度，GitHub 称 Terminal-Bench 4.1 得分71.2%，成本比 Opus 5.5 低57%（厂商自测）；同日 Copilot 还开放「程序化工具调用」公测，减少多步任务的往返和 token。已面向 Copilot 订阅用户。
-https://www.the-ai.news/en/github-launches-copilot-fusion-coding-agent-one-third-cost-chooses-models-reasoning/
-https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
+4. 模型周报：阿里 Qwen4-35B-A3B 开源（Apache-2.0，1M 上下文，OpenRouter 约 $0.024/$0.144 每百万 token）；MiniMax M4 上 OpenRouter；Muse Ember 1.1、SubQ Savant 1.4 免费。对你：低成本跑批量文案/客服可以试。
+https://dev.to/aicheap/model-watch-2026-12-11-qwen4-35b-a3b-goes-open-weight-minimax-m4-hits-274t-muse-ember-11-and-1hmd
 
-5. Amazon Ergo 1.0：开放权重推理模型（1.1T 总参数/55B 激活，1M 上下文），主打 agent 编码，已在 Bedrock 上线，也可自部署。可作为开源编码模型备选。
-https://ecommercenews.asia/story/aws-launches-ergo-model-greenlight-for-ai-agents
+5. Meta 将于 12月14日起在 WhatsApp 全球移除第三方 AI 智能体（仅欧洲、巴西、土耳其保留）。对你：若有做 WhatsApp 机器人获客的，要提前准备。
+https://dailyai.report/archive/2026-12-11
 
-6. 两个开源终端编码 agent：Proton Lumo Code（支持本地模型或接 OpenAI/Anthropic，另有 OpenAI 兼容 API）；MiniMax 开源 mcode，称同等质量比 Claude Code 少用57% token（自测，未经第三方复现）。
-https://proton.me/blog/lumo-code-api
-https://aiinsiders.net/article/minimax-says-its-coding-agent-matches-claude-code-with
+6. AWS 开源 NeptuneMemory：基于图的 MCP 记忆服务，可让 Claude Code、Codex、Cursor、Kiro 跨会话共享长期记忆。对你：编程助手可记住项目上下文。
+https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/
 
-【二、支付行业】
+【二、支付行业动态】
 
-行业动态
+1. 央行注销"民生系"安心支付牌照（12月9日注销），今年已注销13张，累计121张；12月21日起停止受理新收单申请，余额可在2027年1月13日前提现。
+https://www.mpaypass.com.cn/news/202612/11185002.html
 
-1. 联动优势支付被人行青岛市分行警告并罚没约89.64万元（违反账户管理规定、未按规定处理电子支付指令）；其牌照续展8月起处于中止审查状态。
-https://www.mpaypass.com.cn/news/202612/10124839.html
+2. 联动优势支付被人行青岛市分行罚没约89.6万元（罚款85万），涉账户管理、未按规定处理电子支付指令；此前牌照续展已被中止。
+https://finance.sina.com.cn/roll/2026-12-11/doc-inkctvir5013363.shtml
 
-2. 易通商联支付牌照注销（11月30日），今年第12张，累计注销120张，存续牌照151张；注销以预付卡类为主。
-https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8905200.shtml
+3. 银联暂停金钱树（台州）终端生产企业认证资质一个月，飞行检查结果为"不合格且存在安全隐患"。做 POS 机具合作的注意。
+https://www.zfzj.cn/17205.html
 
-3. 银联暂停金钱树终端生产企业资质一个月，原因是支付终端飞行检查「不合格且存在安全隐患」，后续视整改恢复。做 POS 机具的要留意。
-https://www.mpaypass.com.cn/news/202612/11092958.html
+4. 工行山东省分行因收单业务、网络安全、数据安全等9项违法被罚488.05万元。
+https://www.mpaypass.com.cn/news/202612/11152232.html
 
-4. 背景：12月21日有37张支付牌照到期续展；银联此前要求拉卡拉、星驿付、嘉联等15家收单机构暂停新增银行卡商户入网15-30天（条码支付不受影响）。
-https://www.chinafintech.com/2026/12/09/deep-dive-payment-licences-december-21-acquirers/
+【三、支付招标】（按截止日由近到远）
 
-支付招标（按截止日由近到远）
-
-1. 广西农商联合银行财付通联合营销活动代理服务采购（竞争性谈判）
-招标方：广西农商联合银行｜最高限价：服务费率不高于8%（含税）｜截止：12月16日 09:30
-https://www.mpaypass.com.cn/news/202612/09124625.html
-
-2. 四川银行雅安分行2026-2027年综合获客及联合收单营销服务外包（磋商）
-招标方：四川银行雅安分行｜预算：147.68万元（含税）｜响应截止/开启：12月18日 10:00
-https://m.mpaypass.com.cn/news/202612/08094949.html
-
-3. 中信银行郑州分行对公收单业务外包服务采购（公开招标，拟选2家）
-招标方：中信银行郑州分行｜预算：见公告｜截止/开标：12月21日 14:30（须已在支付清算协会备案收单外包机构）
-https://m.mpaypass.com.cn/news/202612/04195652.html
-
-4. 华夏银行西安分行收单业务聚合支付技术服务外包项目
-招标方：华夏银行西安分行｜预算：见公告｜截止/开标：12月23日 14:30
-https://m.mpaypass.com.cn/news/202612/03093913.html
-
-5. 兴业银行福州分行2027-2028年度企金合作收单采购（公开招标）
-招标方：兴业银行福州分行｜预估规模180万元，最高手续费补贴费率0.28%｜截止/开标：12月25日 09:00
-https://m.mpaypass.com.cn/news/202612/04195839.html
-
-6. 邮储银行江苏省分行2027-2029年全省收单业务外包服务集中采购（二次，拟中标3-4家）
-招标方：邮储银行江苏省分行｜预算：1015万元｜投标截止/开标：12月29日 09:00
-https://soft.chinapost.com.cn/cn/report/2612/2317-1.htm
-
-7. 中国邮政青海省分公司商户结算业务及场景建设服务商采购（第二次，拟选3家）
-招标方：中国邮政青海省分公司｜预算：913万元/年，3年共2739万元｜截止/开标：12月29日 09:30
-https://soft.chinapost.com.cn/cn/report/2612/2559-1.htm
-
-8. 华夏银行成都分行收单业务场景化合作渠道建设项目（竞争性磋商，供应商征集）
-招标方：华夏银行成都分行｜预算：见公告｜截止：见公告（需有效支付业务许可证）
+1. 华夏银行成都分行收单业务场景化合作渠道建设项目供应商征集｜招标方：华夏银行成都分行｜预算：见公告｜报名截止：12月16日（征集期12/10-12/16，需持支付业务许可证）
 https://www.mpaypass.com.cn/news/202612/09152211.html
 
-中标/成交动态
+2. 兴业银行龙岩分行2026-2028年度合作收单采购项目（12月3日发布，仍可报名）｜招标方：兴业银行龙岩分行｜预算：约120万元｜投标截止/开标：12月24日 09:00
+https://m.mpaypass.com.cn/news/202612/03130041.html
 
-- 北京银行信用卡中心2026-2029年POS收单专业化服务集中采购：银联商务北京分公司成交，金额190,415.08元。
-https://www.mpaypass.com.cn/news/202612/10161116.html
-- 广发银行信用卡中心微信和支付宝服务商集采项目中选结果公示（12/10）。
-https://www.mpaypass.com.cn/news/202612/10171714.html
-- 昆山农商银行2027年收单二维码牌项目采购结果公示（12/10）。
-https://www.mpaypass.com.cn/news/202612/10113901.html
+3. 华夏银行武汉分行联合收单服务项目（竞争性磋商，选约6家）｜招标方：华夏银行武汉分行｜预算：见公告｜报名至12月17日，响应截止/磋商：12月25日 09:30
+https://www.mpaypass.com.cn/news/202612/11140805.html
+
+4. 中国邮政青海省分公司商户结算业务及场景建设服务商采购（第二次）｜招标方：中国邮政青海省分公司｜预算：913万元/年，3年共2739万元｜投标截止/开标：12月29日 09:30（文件12/9-12/15获取）
+https://www.chinapost.com.cn/cn/report/2612/2559-1.htm
+
+5. 邮储银行江苏省分行2027-2028年收单设备集中采购（云喇叭、语音播报码台、全功能扫码设备，选2家）｜招标方：邮储银行江苏省分行｜预算：230万元｜投标截止：2027年1月5日 09:30
+https://www.mpaypass.com.cn/news/202612/11124200.html
+
+中标动态：兴业银行南平分行2027年零售自收单第三方专业化服务项目，中标候选人为通联支付福建分公司，公示期12月10日至15日。
+https://www.mpaypass.com.cn/news/202612/11140433.html
 
 免费订阅：hot.yqspay.com
