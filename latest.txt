@@ -1,63 +1,74 @@
-2026-12-17
-每日早报 · 12月17日（周四）
+2026-12-18
+每日早报 · 12月18日（周五）
 
 【一、AI 工具快报】
 
-1. OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 成绩高于 Gemini 4 Neon 和 Claude Fable 5.2，Codex、Responses API、Agents API 新增音视频理解，Plus/Pro/Business 用量上限提到 3 倍。写代码、做 Agent 可以直接试。
-https://aibriefs.news/briefing/2026-12-16
+1. OpenAI 发布旗舰 GPT-6.3 Astra：Terminal-Bench 4.1 成绩高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本约为后者十分之一；Codex、Responses API 新增音视频理解，Plus/Pro/Business 用量上限提到 3 倍。写代码和做自动化的成本降了。
+https://aibriefs.news/card/90bdf102-6781-4581-81d3-5562d63bb060
 
-2. Google 发布 Gemini Live 1 和 Gemini Live Duplex 1：后者是首个能同时看、听、说的全双工模型，前者支持 70+ 语言、2000+ 音色。做语音客服、语音获客可以评估。
+2. Perplexity for Engineering 上线：Mac 应用和 CLI 的编程智能体，同一任务中途可切换 Claude/Gemini/GPT 等模型，可跑在远程机器上，Pro/Max 订阅今天起可用；官方称在 Artificial Analysis 编程智能体榜单 60.2 分排第一。已有订阅的话可以直接试。
+https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
+
+3. Claude Code v2.1.349：并发子代理默认上限 20 提到 64，MCP 服务器可主动推送事件（Pro/Max/Ultra 测试），内置 Claude Platform 插件可在终端查 API 文档。跑并行任务的更顺手。
+https://claude-news.today/en/briefings/briefing-2026-12-17/
+
+4. Mistral 5 Nano / Flash 开放权重预览：1M 上下文，Flash 每百万 token 约 $0.21 输入 / $0.60 输出，已上 OpenRouter。适合低成本跑批量文案或获客自动化。
+https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia
+
+5. DeepSeek V4.1 Flash 1214：MIT 开源，Terminal-Bench 4.1 从 39.2 升到 61.1，编程任务成本在第三方评测里是前十最低之一。做开发的备用便宜模型。
+https://aibriefs.news/card/bca2f5a9-c767-4560-bdf2-6f484e5ce07c
+
+6. Google 发布 Gemini Live 1 与全双工 Gemini Live Duplex 1：70+ 语言、2000+ 音色，AI Studio 和 Live API 今天可用。做语音客服/外呼类获客可以试。
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
-
-3. Perplexity 开源 Hydra 1 Flash：321B MoE，MIT 协议，上下文约 100 万 token，多个副本分工做联网研究并带引用。可自部署做调研和竞品监控（权重约 328GB，门槛不低）。
-https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16
-
-4. Google 发布音乐模型 Lyria 4：最长 5 分钟 48kHz，可哼唱成曲、改单个乐器或段落，已进 Gemini API 和 AI Studio。做营销短视频配乐、广告 BGM 可用。
-https://toolsift.ai/llm-news/2026-12-16/
-
-5. 快手 Kling 4.5 预览版向订阅用户开放：单次生成 3–45 秒视频，带立体声、音效和口型对白，新增低价 480p 草稿模式。做营销视频先用草稿模式试稿更省钱。
-https://toolsift.ai/llm-news/2026-12-16/
 
 【二、支付行业】
 
-行业动态
+（一）行业动态
 
-1. 安心支付（民生系）主动注销牌照，年内第 13 张，累计注销 121 张，现存约 150 张。12月21日起停止新增收单业务。
-https://www.21jingji.com/article/20261215/herald/09d50d7176edc8fe4da1350f52ff4ad3.html
+1. 开联通支付 3843.49 万元央行罚单获法院准予执行：12月15日北京西城法院公告送达裁定书，该公司牌照已于5月注销。
+https://www.zfzj.cn/17383.html
 
-2. 随行付增资申请被人行北京分行不予许可（注册资本 1.999 亿，测算需 2–3 亿），牌照 2027 年 6 月到期。随行付称新方案已获受理，业务正常。
-http://www.cenr.com.cn/cyjj/jr/2026/12/16/238384.html
-
-3. 银联收紧收单合规：十余家收单机构被暂停新增商户入网，终端厂商金钱树被暂停认证资质一个月。
+2. 银联收单合规从严：十余家收单机构被暂停新增商户入网，终端厂商金钱树被暂停认证资质一个月，重点查商户审核和终端序列号管理。
 https://finance.sina.com.cn/roll/2026-12-16/doc-inkeivwh6911619.shtml
 
-4. 人行深圳分行公示第三批 328 家无资质却在名称或经营范围含"支付""征信"字样的主体。
-https://www.mpaypass.com.cn/news/202612/15174706.html
+3. 随行付增资被人民银行北京市分行不予许可：公司称已提交新方案并获受理，支付业务正常；牌照续展受关注。
+https://mobile.bjd.com.cn/pages/article/detail?id=s6b2165e1e4b0e42f8f04306d
 
-支付招标（按截止日由近到远）
+4. 互金协会通报收银台整改：美团、快手、抖音商城、拼多多等8款App整改不到位，15个工作日内须完成。
+https://www.zfzj.cn/17395.html
 
-1. 兴业银行南昌分行 2027 年零售收单业务项目供应商征集｜预算：见公告｜征集截止 12月22日｜经该行采购门户报名
+（二）支付招标（按截止日由近到远）
+
+1. 兴业银行南昌分行 2027年零售收单业务项目供应商征集
+招标方：兴业银行南昌分行｜预算：见公告｜截止：2026-12-22
 https://www.mpaypass.com.cn/news/202612/15181532.html
 
-2. 华夏银行武汉分行联合收单服务项目（竞争性磋商，拟选约6家）｜预算：不承诺金额｜报名截止今天12月17日17:00，响应及磋商 12月25日9:30
+2. 华夏银行西安分行 收单业务聚合支付技术服务外包项目（公开招标，选3家）
+招标方：华夏银行西安分行｜预算：见公告｜递交/开标：2026-12-23 14:30（12月2日发布，仍在期内）
+https://www.hxb.com.cn/hxb/jrhx/hxxw/zbgg/zbgg/xafx/2026120209524498236/index.shtml
+
+3. 华夏银行武汉分行 联合收单服务项目（竞争性磋商，选6家）
+招标方：华夏银行武汉分行｜预算：见公告｜响应文件递交/磋商：2026-12-25 09:30
 https://www.mpaypass.com.cn/news/202612/11140805.html
 
-3. 兴业银行合肥分行 2027 年第三方合作收单机构项目（拟选不超12家，安徽）｜预算：见公告｜文件获取至12月21日，投标截止 2027年1月4日9:30
+4. 四川银行巴中分行 2027年联合收单商户拓展服务采购（竞争性磋商）
+招标方：四川银行巴中分行｜预算：50万元（含税）｜递交/开启：2026-12-28 10:30（报名至12-22）
+https://www.mpaypass.com.cn/news/202612/16165414.html
+
+5. 邮储银行江苏省分行 2027-2029年全省收单业务外包服务集中采购（二次）
+招标方：邮储银行江苏省分行｜预算：1015万元｜投标截止：2026-12-29 09:00（招标文件获取截至今天12-18 17:00）
+https://www.chinapost.com.cn:10443/cn/report/2612/2317-1.htm
+
+6. 兴业银行合肥分行 2027年第三方合作收单机构项目（选不超12家，服务安徽）
+招标方：兴业银行合肥分行｜预算：见公告｜投标截止：2027-01-04 09:30（文件获取至12-21）
 https://www.mpaypass.com.cn/news/202612/15181251.html
 
-4. 邮储银行江苏省分行 2027-2028 年收单设备集中采购（云喇叭、码台、扫码设备）｜预算230万元｜投标截止 2027年1月5日9:30
-https://www.mpaypass.com.cn/news/202612/11124200.html
+7. 邮储银行江苏省分行 全省2027-2028年收单设备集中采购（云喇叭、语音播报码台、扫码设备）
+招标方：邮储银行江苏省分行｜预算：230万元｜投标截止：2027-01-05 09:30
+https://www.chinapost.com.cn/cn/report/2612/3610-1.htm
 
-5. 中国银行河北省分行银行卡收单业务外包服务采购｜预算390万元（两年）｜投标截止 2027年1月5日9:30（须有收单外包备案，不接受持牌收单机构）
-https://www.mpaypass.com.cn/news/202612/15173743.html
-
-6. 农行河北省分行全省商户收单业务外包项目｜预算4059.5万元（3年，分3区域）｜投标截止 2027年1月6日9:00
+8. 农行河北省分行 全省商户收单业务外包项目（3年，分3个区域）
+招标方：农行河北省分行｜预算：约4059.5万元（不含税）｜投标截止：2027-01-06 09:00（文件发售至今天12-18 17:00）
 https://www.mpaypass.com.cn/news/202612/15181921.html
-
-7. 邮储银行青海省分行智能收银设备采购｜预算：单价限价，见文件｜投标截止 2027年1月6日9:30
-https://www.mpaypass.com.cn/news/202612/16193007.html
-
-中标动态：平阴农商银行联合收单业务入围采购成交，济南联都（2.00‰）和拉卡拉（3.00‰）入围，公示期 12月17日至21日。
-https://m.mpaypass.com.cn/news/202612/16165018.html
 
 免费订阅：hot.yqspay.com
