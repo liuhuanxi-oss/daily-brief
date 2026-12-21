@@ -1,74 +1,70 @@
-2026-12-20
-每日早报 · 12月20日（周日）
+2026-12-21
+每日早报 · 12月21日（周一，覆盖12/18-12/21）
 
-【一、AI 工具快报】
+一、AI 工具快报
 
-1. Google 发布 Gemini Helium：替代上月的 Hydrogen，价格不变（输入$1.50/输出$7.50 每百万token），输出token最多少40%，百万上下文，已上线 Gemini App/API/AI Studio。对你：写代码、做批量文案更省钱更快。
-https://www.yugatech.com/news/google-launches-gemini-helium/
+1. Gemini Helium 发布（12/18）：Google 新一代高频/编码模型，$1.50/$7.50 每百万 token，Gemini API 和 AI Studio 免费层可用，已成 OpenCode 默认模型。做开发可直接换来省成本。
+https://www.neowin.net/news/googles-gemini-helium-matches-claude-opus-55-at-a-third-of-the-cost/
+https://allainews.co.za/news/gemini-helium-leads-a-busy-week-for-ai-developers
 
-2. OpenAI 推出 GPT-Live-1.2：ChatGPT 语音可同时听、说、看（摄像头/共享屏幕），API 同步加全双工视频和10个新音色。对你：做语音/视频客服或获客外呼 demo 可以试。
-https://aibriefs.news/card/99f936ea-c551-4155-8410-645ebecf92e4
+2. OpenAI GPT-Live-1.2：全双工实时语音+视频/共享屏幕，成为 ChatGPT 付费版默认语音，API 同步开放，也用于 Codex 语音。可做语音获客/客服 demo。
+https://senx.ai/news/2026-12-19-daily-ai-news
 
-3. Meta 开源 Muse Glimmer 1.5：30B 多模态模型，Apache 2.0，单张消费级显卡/Mac 可跑，OpenAI 兼容接口，4bit 缓存下32GB内存装得下1M上下文。对你：免费本地编程 agent，不花 API 钱（跑分为厂商自报）。
-https://dev.meta.ai/models/muse-glimmer
+3. Codex v0.179.0 新增 Focus Mode、固定云任务等；OpenCode v2.6.5 起默认用 Gemini Helium。
+https://digintoai.com/en/articles/codex-0-179-focus-mode-opencode-gemini-helium-kimi-k3-copilot-5b213f04d81d
 
-4. Prime Intellect 发布 INTELLECT-4：284B MoE（激活13B），MIT 协议，1M 上下文，已上 Hugging Face 和 OpenRouter。对你：OpenRouter 上多一个开源长程 agent 模型可调用。
-https://icreat.ai/ai-news/daily/2026-12-20
+4. Claude Code v2.1.353：MCP 服务的 skills 正式可用，JSON 输出加 earlier_results，新增 ctrl+x d 拒绝被拦截命令。
+https://www.syntorak.com/ai-news/2026-12-19
 
-5. Grok Build 云端 Agent 新增 macOS 虚拟机（测试版）：预装 Xcode 和 iOS 模拟器，agent 能自己编译、跑 App 并回传截图录屏；Linux 端支持安卓模拟器。测试期含在带云端 Agent 的套餐里不额外收费。对你：做 iOS/安卓端开发可让 agent 云端自测。
-https://docs.grok.com/build/agents-window/cloud-agent/macos
+5. INTELLECT-4 上线 OpenRouter：284B MoE（13B 激活），1M 上下文，$0.10/$0.40 每百万 token，面向长时 agent，价格极低，适合批量跑任务。
+https://tpsreport.news/changelog
 
-6. 官方 MCP 参考服务器 v2.9.0 修复两个安全问题（filesystem 服务 CPU 拒绝服务、git 服务会把远程地址里的 token 暴露给模型）。注意：filesystem 需手动 npm install @modelcontextprotocol/server-filesystem@2.5.0 才升得上。对你：用 MCP 做工具链的建议今天就升。
-https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0
+6. Meta Muse Glimmer 1.5（12/18）：Apache 2.0 开源的本地 30B 级 agent 模型，可商用自部署。
+https://senx.ai/news/2026-12-19-daily-ai-news
 
-【二、支付行业】
+二、支付行业
 
-（一）行业动态
+【行业动态】
 
-1. 央行公布12月批次支付牌照续展：14家换发长期牌照（天翼支付、联通支付、中移支付、海科融通、顺丰恒通等）；宝付、易票联、中金支付、电银、首信易、鲲鹏支付6家中止审查；3家不予续展（中联信、酷宝、万卡德）；7家注销（含开店宝）；易极付续展申请不予受理。
+1. 央行12月批次牌照续展：14家换发长期牌照（含天翼、联通、中移支付、海科融通、富临门等），6家中止审查（宝付、易票联、中金、电银、首信易、鲲鹏），11家退出（3家不予续展、7家注销、1家不予受理）。中金支付12/20公告称整改已基本完成。
 https://www.mpaypass.com.cn/news/202612/18184526.html
+https://finance.sina.com.cn/stock/zqgd/2026-12-20/doc-inkeurzp8094470.shtml
 
-2. 年内已有13家支付机构注销牌照，累计核发271张、注销121张，存量持牌机构150家。
-https://www.cnfin.com/hb-lb/detail/20261217/4510124_1.html
+2. 丰景支付、汇联通支付牌照在续展前被注销（12/11注销），已注销牌照累计123张。
+https://www.mpaypass.com.cn/news/202612/19095826.html
 
-3. 开联通支付3843.49万元罚单获法院准予执行（北京西城法院12月15日公告送达裁定书），其支付牌照已于5月注销。
-https://www.zfzj.cn/17383.html
+3. 互金协会通报：8家第三方平台支付工具与信贷产品区隔展示整改不到位，15个工作日内须整改。
+http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261218_3334731.shtml
 
-4. 随行付变更注册资本申请未获监管许可，其注册资本1.999亿元，对照条例资本门槛仍有缺口，换证窗口期成样本。
-https://m.21jingji.com/article/20261218/herald/d516d15ae734457eebe33a9daf87b26b.html
+4. 中国支付清算协会提示：审慎提供免密支付和自动扣（续）费等服务。
+https://www.mpaypass.com.cn/news/202612/19101221.html
 
-（二）支付招标（按截止日由近到远）
+【招标信息】（按截止日由近到远；以下均为免费公开页面）
 
-1. 兴业银行南昌分行2027年零售收单业务项目供应商征集
-招标方：兴业银行南昌分行｜预算：见公告｜征集截止：2026-12-22｜要求：支付交易处理I类牌照或收单外包备案，需有与大行联合收单案例
-https://www.mpaypass.com.cn/news/202612/15181532.html
+1. 邮储银行江苏省分行2027-2029年全省收单业务外包服务集中采购（二次）｜预算1015万元｜12月29日09:00投标截止/开标
+https://www.chinapost.com.cn/cn/report/2612/2317-1.htm
 
-2. 四川银行巴中分行2027年联合收单商户拓展服务采购（竞争性磋商）
-招标方：四川银行巴中分行｜预算：含税50万元｜响应文件截止/开启：2026-12-28 10:30（12月22日前报名）
-https://www.mpaypass.com.cn/news/202612/16165414.html
+2. 农行河北省分行全省商户收单业务外包项目｜预算4059.5万元（不含税）｜2027年1月6日09:00截止
+https://m.mpaypass.com.cn/news/202612/15181921.html
 
-3. 中国银行河北省分行银行卡收单业务外包服务采购
-招标方：中国银行河北省分行｜预算：两年共390万元（195万/年）｜投标截止/开标：2027-01-05 09:30（12月22日前领标书）｜须为收单外包备案机构，不接受持牌收单机构
-https://www.mpaypass.com.cn/news/202612/15173743.html
-
-4. 农行河北省分行全省商户收单业务外包项目
-招标方：农业银行河北省分行｜预算：约4059.5万元（不含税，3年，分3个区域）｜投标截止：2027-01-06 09:00｜限价：POS商户服务费14元/台/月，聚合码10元/户/月，拓展240元/户
-https://www.mpaypass.com.cn/news/202612/15181921.html
-
-5. 邮储银行青海省分行智能收银设备采购
-招标方：邮储银行青海省分行｜预算：单价限价，见招标文件｜投标截止：2027-01-06 09:30（12月23日前获取标书）
-https://www.mpaypass.com.cn/news/202612/16193007.html
-
-6. 河北省农信联社综合收单服务平台支付终端入围项目
-招标方：河北省农村信用社联合社｜预算：见公告（框架入围，云音箱、智能POS两个标段各入围3家）｜投标截止：2027-01-14 09:00｜标书费0元
+3. 河北省农村信用社联合社综合收单服务平台支付终端入围（云音箱、智能POS两标段，各3家入围）｜预算见公告｜2027年1月14日09:00截止
 https://www.mpaypass.com.cn/news/202612/19204511.html
 
-中标动态：
-- 中信银行宁波分行商业收银管理系统（预算200万）中标候选人：科传计算机、境衍信息、东帆信息，公示至12月21日
-https://www.mpaypass.com.cn/news/202612/18195304.html
-- 中信银行南宁分行“桂小通”聚合支付平台采购项目成交公告（12月18日）
-https://mpaypass.com.cn/news/202612/18193939.html
-- 无锡农商银行2027-2028年度收单业务外包服务及拓展服务合作机构入围项目中标候选人公示（12月18日）
+4. 徐州市公安局监所代管金数字人民币智慧存管平台公开遴选｜采购人不付费，合作机构自担投入｜截止见公告
+https://www.mpaypass.com.cn/news/202612/21095000.html
+
+5. 浦发银行数字人民币硬钱包生产及个人化制作招标（入围2-4家，3年）｜预算、截止见公告
+https://www.mpaypass.com.cn/news/202612/18093456.html
+
+【中标/成交动态】
+
+6. 无锡农商银行2027-2028收单业务外包入围：候选人为江苏亚银网络、证联网络科技（苏州）、江苏日知信息、无锡卡付天下（12/18公示）
 https://www.mpaypass.com.cn/news/202612/18193647.html
+
+7. 中信银行南宁分行“桂小通”聚合支付平台采购：广西计算中心有限责任公司成交（12/18）
+https://www.mpaypass.com.cn/news/202612/18193939.html
+
+8. 中信银行宁波分行商业收银管理系统（预算200万）：第一候选人广州科传计算机，公示至12/21
+https://www.mpaypass.com.cn/news/202612/18195304.html
 
 免费订阅：hot.yqspay.com
