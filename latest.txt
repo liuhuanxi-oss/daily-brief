@@ -1,72 +1,63 @@
-2026-12-25
-每日早报 · 12月25日（周五）
+2026-12-26
+每日早报 · 12月26日（周六）
 
-【一、AI 工具快报】
+一、AI 工具快报
 
-1. 腾讯开源 Hy4.1 flash（220B/12B激活，100万上下文，价格不变），OpenCode 已限时免费接入。适合拿来免费跑编码/前端生成，省 API 成本。
-https://alphasignal.ai/news/opencode-gives-developers-free-access-to-tencent-s-220b-hy4-1-flash
+1. Kimi K3.2 Flash 上线 OpenRouter：1M 上下文，输入 $0.30/百万、输出 $1.20/百万，Kimi.com 可免登录试用，Claude Code/Codex/Cursor 也能接。写前端、跑批量 agent 成本很低。
+https://rss.bz/digest/2026-12-25
 
-2. 智谱开源 GLM-5.4 权重（754B，允许商用，大型 MaaS 厂商需安全审查）。可自部署或等第三方 API 上线做对比。
-https://huggingface.co/zai-org/GLM-5.4
+2. OpenAI Codex 额度圣诞二次重置：太平洋时间 12/26 16:00 前到账，ChatGPT 付费用户假期可多跑 Codex 任务。
+https://aicrier.com/post/v74eneg1yetuqj9ckidr
 
-3. OpenAI Agents API 新增 3 个预置只读 Agent：CI 故障诊断、代码审查、安全审查（接 GitHub MCP，无需沙箱）；ChatGPT/Codex 同步上线音效生成（付费用户）。可直接接到你的仓库做自动 review。
-https://releasebot.io/updates/openai
+3. Claude 用量上限翻倍至 1月3日：节假日促销，有重活（改造知识库、批量文档、做原型）现在跑最划算。
+https://aiskills.team/en/blog/ai-digest-2026-12-25
 
-4. Mistral 升级 Vibe 编码 agent 外壳：Mistral 5 Nano 编码指数 31→42，Flash 43→47，模型权重没变。想试低成本编码 agent 的可关注。
-https://superobserver.ai/story/mistral-vibe-upgraded-coding-agent-harness/
+4. 腾讯混元 Hy4.1 flash 在 OpenCode 限时免费：开源 220B（激活 12B）、1M 上下文，可免费试试做编程助手。
+https://fluxaivory.com/ai-radar-20261226
 
-5. 蚂蚁 inclusionAI 发布 Ling-Harness v1.0.0：MIT 协议的终端编码 agent（命令 lingcode），免费可商用。
-https://www.askwhys.com/china-ai-daily-2026-12-25/
+5. 蚂蚁 Ling-3.3-flash 开源：560B 多模态 MoE，MIT 许可，可商用，API 稍后开放。想自部署国产大模型的可以关注。
+https://www.ai345.info/ai-radar/ai-model-availability
 
-6. OpenCode Go 新增 SubQ Savant 1.4 / 1.5 模型。用 OpenCode 的话多一个可选模型。
-https://geekxiao.com/ai-daily-report-2026-12-25/en/
+6. Cognition 给 ChatGPT 用户送 30 天免费 Devin（含 $200 额度）：想试 AI 工程师写代码的可以领。
+https://aiskills.team/en/blog/ai-digest-2026-12-25
 
-【二、支付行业动态】
+二、支付行业动态
 
-1. 易生支付甘肃分公司因反洗钱三项违规（制度、尽调、资料留存）被人行甘肃分行警告并罚42.5万元；年内人行对支付机构罚单共41张、罚没超3.57亿元。
-https://news.10jqka.com.cn/20261224/c683251941.shtml
+1. 央行北京分行同日公布两张大罚单：爱农驿站罚没 2214 万，中欣银宝通罚款 425 万，两家支付牌照均已注销（12月18日牌照续展批次中被注销）。
+https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmimy0487986.shtml
 
-2. 年内已有15家支付机构完成牌照注销，持牌机构约148家；丰景支付、汇联通支付12月11日提前注销，预付卡机构加速离场。
-https://finance.sina.com.cn/money/bank/gsdt/2026-12-24/doc-inkffwuf7498896.shtml
+2. 平安付两家主体因违规开立支付账户合计罚没 270.74 万元（央行上海分行，12/25 公示）。
+https://dahecube.com/article/297065.html
 
-3. 12月以来多家银行因违反收单/商户管理规定被罚：工行山东分行488.05万、广西北部湾银行391.14万、农行绍兴分行305.15万等。
-https://www.mpaypass.com.cn/news/202612/24132640.html
+3. 湖南潇湘支付被罚 97 万：涉特约商户管理、预付卡、数据安全等 6 类违规。
+https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfkfyn0846287.shtml
 
-4. 12月续展批次（12月18日公示）：14家换发长期牌照，6家中止审查，11家未获续展（3家不予续展、7家注销、1家不予受理），后续仍在发酵。
-https://digital.china.com/caijing/2026-12/21/content_12202610388.html
+4. 易生支付甘肃分公司因反洗钱被罚 42.5 万；年内支付机构罚单共 41 张、罚没超 3.57 亿元；持牌机构降至约 148 家，今年已注销 15 家。
+http://finance.sina.com.cn/money/bank/gsdt/2026-12-25/doc-inkfhyfr6644488.shtml
 
-【三、支付招标】（按截止日由近到远）
+三、支付招标（按截止日由近到远）
 
-1. 中信银行郑州分行 对公收单业务外包（达标POS及码牌）中标候选人公示
-招标方：中信银行郑州分行｜预算：见公告｜公示至12月25日｜第1名福建银众（POS 35元/台/月，码牌 3元/个/月），服务期2027.1-2028.12
-https://www.mpaypass.com.cn/news/202612/22171825.html
+1. 贵州银行 2027年度收单设备（智能POS、云音响、云打印机、扫码终端）供应商征集
+招标方：贵州银行｜预算：见公告｜截止：2026-12-30 18:00
+https://m.mpaypass.com.cn/news/202612/24132924.html
 
-2. 邮储银行云南省分行 2027年收单业务外包服务采购（公开招标，编号2026CG048）
-招标方：邮储银行云南省分行｜预算：设含税单价控制价，见公告｜12月29日17:00前获取文件，投标截止2027年1月12日9:00｜要求支付清算协会收单外包备案
-https://soft.chinapost.com.cn/cn/report/2612/7106-1.htm
+2. 贵州银行 2027年收单外包服务（终端维护、商户培训、巡检）供应商征集
+招标方：贵州银行｜预算：见公告｜截止：2026-12-30 18:00
+https://m.mpaypass.com.cn/news/202612/24140542.html
 
-3. 贵州银行 2027年度收单设备（智能POS、云音响、云打印机、扫码终端）供应商征集
-招标方：贵州银行｜预算：见公告｜报名截止12月30日18:00
-https://www.mpaypass.com.cn/news/202612/24132924.html
+3. 中国邮政集团 2027-2028年智能POS机采购（预估 9560 台）
+招标方：中国邮政集团｜预算：设最高限价，见公告｜文件获取至 2026-12-31，投标截止见公告
+https://jiangxi.chinapost.com.cn/cn/report/2612/8159-1.htm
 
-4. 贵州银行 2027年收单外包服务（终端维护、商户培训、巡检）供应商征集
-招标方：贵州银行｜预算：见公告｜报名截止12月30日18:00
-https://www.mpaypass.com.cn/news/202612/24140542.html
-
-5. 建行广东省分行 商户专业化服务外包项目供应商市场调研
-招标方：建设银行广东省分行｜预算：见公告｜截止12月31日17:30｜需有收单机构商户外包案例
-https://www.mpaypass.com.cn/news/202612/24192740.html
-
-6. 建行广东省分行 2027年数字人民币全场景优惠券（消费红包及数币满减）采购供应商调研
-招标方：建设银行广东省分行｜预算：见公告｜截止12月31日17:30｜需微信/支付宝类立减金或数币活动案例
-https://www.mpaypass.com.cn/news/202612/25092340.html
-
-7. 中国邮政青海省分公司 商户结算业务及场景建设服务商（新一轮，QHSC-FW-26022）
-招标方：中国邮政集团青海省分公司｜预算：913万元/年，两年1826万元｜投标截止2027年1月14日9:00｜需支付业务许可证，采购2家
+4. 中国邮政青海省分公司 商户结算业务及场景建设服务商（新一轮，选2家）
+招标方：中国邮政青海省分公司｜预算：913万元/年，两年共 1826万元｜截止：2027-01-14 09:00
 https://soft.chinapost.com.cn/cn/report/2612/7933-1.htm
 
-8. 交通银行深圳分行 2027年收单业务线下维护服务项目 中标结果：陕西浦思信息科技（已结果公告）
-招标方：交通银行深圳分行｜预算：见公告｜服务期1年
-https://m.mpaypass.com.cn/news/202612/22171157.html
+5. 兴业银行杭州分行 2027-2028年第三方支付公司合作收单项目（入围最多10家，需支付牌照）
+招标方：兴业银行杭州分行｜预算：见公告｜截止/开标：2027-01-18 09:30
+https://m.mpaypass.com.cn/news/202612/25193817.html
+
+中标动态：兴业银行福州分行 2027-2028年度企金合作收单采购项目 中标候选人公示（12/25）
+https://www.mpaypass.com.cn/news/202612/25170020.html
 
 免费订阅：hot.yqspay.com
